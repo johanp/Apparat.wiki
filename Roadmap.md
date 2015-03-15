@@ -1,5 +1,5 @@
-# 0.6.0
-Haxe version, out now!
+# 0.6.0 - released
+* first version using Haxe
 
 # 0.7.0
 * 
